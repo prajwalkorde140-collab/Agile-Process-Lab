@@ -40,3 +40,43 @@ A food delivery application team regularly collects customer feedback and improv
 ## Conclusion
 
 Agile methodology helps developers build quality software through teamwork, flexibility, continuous delivery and customer satisfaction.
+# Question 2: Team Formation & Project Selection
+
+## 1. Team Formation
+
+We have formed a team of 3 students to develop a mini project using Agile methodology.
+
+**Team Members:**
+
+1. Prajwal Eknath Korde
+2. Rohite Pandurang Handge
+3. Student 3
+
+## 2. Project Selection
+
+**Project Name:** ParkEase – Smart E-Parking Management System
+
+**Selected Domain:** Web Application
+
+## 3. Project Description
+
+ParkEase is a web-based smart parking management system. It allows vehicle owners to find available parking spaces and book parking slots online. It also helps parking owners manage parking spaces and bookings.
+
+## 4. Objectives
+
+1. To provide online parking slot booking.
+2. To reduce traffic congestion.
+3. To save users' time.
+4. To manage parking spaces efficiently.
+5. To provide secure vehicle entry and exit.
+
+## 5. Tools and Technologies
+
+- HTML
+- CSS
+- JavaScript
+- LocalStorage
+
+## Conclusion
+
+Our team selected ParkEase as a Web Application mini project. It helps users find and book parking spaces easily and makes parking management more efficient.
